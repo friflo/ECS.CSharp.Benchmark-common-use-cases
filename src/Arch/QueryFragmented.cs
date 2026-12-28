@@ -1,4 +1,4 @@
-﻿using System.Runtime.CompilerServices;
+using System.Runtime.CompilerServices;
 using Arch.Core;
 using Arch.Core.Extensions;
 using BenchmarkDotNet.Attributes;
@@ -10,7 +10,6 @@ public class QueryFragmented_Arch : QueryFragmented
 {
     private World               world;
     private QueryDescription    queryDescription;
-    private ForEach1            forEach;
     private Query               query1;
 
     [GlobalSetup]

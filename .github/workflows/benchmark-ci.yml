@@ -10,10 +10,10 @@ jobs:
     steps:
     - uses: actions/checkout@v4
     
-    - name: Setup .NET 8.0
-      uses: actions/setup-dotnet@v4
+    - name: Setup .NET
+      uses: actions/setup-dotnet@v6.1.0
       with:
-        dotnet-version: 8.0.101
+        dotnet-version: 10.0.x
 
     - name: Restore dependencies
       working-directory: ./src
@@ -25,4 +25,4 @@ jobs:
 
     - name: Benchmark
       working-directory: ./src
-      run: dotnet run -c Release --filter \* --job Dry --disableLogFile
+      run: dotnet run --framework net10.0 -c Release --filter \* --job Dry --disableLogFile
