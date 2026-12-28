@@ -1,4 +1,4 @@
-﻿using System.Runtime.CompilerServices;
+using System.Runtime.CompilerServices;
 using Arch.Core;
 using BenchmarkDotNet.Attributes;
 
@@ -12,8 +12,6 @@ public class QueryComponents_Arch : QueryComponents
     private QueryDescription    query5Description;
     private Query               query1;
     private Query               query5;
-    private ForEach1            forEach1;
-    private ForEach5            forEach5;
 
     [GlobalSetup]
     public void Setup()
