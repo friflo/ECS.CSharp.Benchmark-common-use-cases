@@ -24,7 +24,7 @@ public class CreateBulk_Arch : CreateBulk
 
     protected override void CreateEntity1Component()
     {
-        world.EnsureCapacity(ComponentTypes1, Entities);
+        world.Reserve(ComponentTypes1, Entities);
         for (int n = 0; n < Entities; n++)
         {
             world.Create(n);
@@ -33,7 +33,7 @@ public class CreateBulk_Arch : CreateBulk
 
     protected override void CreateEntity3Components()
     {
-        world.EnsureCapacity(ComponentTypes3, Entities);
+        world.Reserve(ComponentTypes3, Entities);
         for (int n = 0; n < Entities; n++)
         {
             world.Create(n,n,n);
